@@ -1,0 +1,331 @@
+html,
+body {
+	min-height: 100%;
+}
+
+:root {
+	--ink: #17171a;
+	--muted: #77777f;
+	--paper: #f0eee8;
+	--accent: #f05a35;
+	--electric: #023e8a;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	font-family: "Futura", "Montserrat", sans-serif;
+	color: var(--ink);
+	background:
+		radial-gradient(circle at 90% 12%, rgba(90, 93, 232, 0.10), transparent 20rem),
+		linear-gradient(rgba(23, 23, 26, 0.035) 1px, transparent 1px),
+		var(--paper);
+	background-size: auto, 100% 32px, auto;
+}
+
+h1, h2, h3,
+.card-title,
+.display-4 {
+	font-family: "DM Serif Display", serif;
+	font-weight: 400;
+}
+
+.navbar {
+	background: rgba(206, 198, 198, 0.88) !important;
+	border-bottom: 1px solid rgba(23, 23, 26, 0.12);
+	backdrop-filter: blur(16px);
+}
+
+.navbar-brand img {
+	object-fit: contain;
+}
+
+ul.navbar-nav>li>a{
+	font-family: "Futura", "Montserrat", sans-serif;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0;
+	text-transform: uppercase;
+}
+
+.navbar-nav .nav-link {
+	color: var(--ink);
+	transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+	color: var(--accent);
+}
+ul.navbar-nav>li.nav-item.dropdown>.dropdown-menu>a{
+	letter-spacing: 0.2rem;
+}
+
+
+section {
+	margin-top: 2rem;
+}
+.list-unstyled{   /*kontakt deo*/
+	list-style-type: none;
+}
+.list-unstyled li{
+	padding:1.5rem;
+	border-bottom: 1px solid black;
+}
+.list-unstyled li a{
+	text-decoration: none;
+	color: black;
+}
+
+.list-unstyled li a:hover{
+	color:#023e8a;
+}
+/* .row row-cols-1 row-cols-md-3 g-4>col{
+    width: 30px;
+} */
+
+
+.photo-gallery{
+	color: #313437;
+	background-color: #fff;
+}
+
+.photo-gallery .photos{
+	padding-bottom: 20px;
+}
+
+.photo-gallery .item{
+	padding-bottom: 30px;
+}
+
+.row, .row-cols-1, .row-cols-md-4, .g-4{
+	margin:0;
+	padding:10px;
+}
+
+#kartice2 > h3{
+	margin-left: 2rem;
+}  
+
+#kartice3 > h3{
+	margin-left: 2rem;
+}
+#slider {
+	width: min(92%, 1180px);
+	margin: 7.5rem auto 4rem;
+}
+
+#slider img {
+	display: block;
+	width: 100%;
+	height: clamp(280px, 48vw, 620px);
+	object-fit: cover;
+	border: 1px solid var(--ink);
+	border-radius: 2px;
+	box-shadow: 14px 14px 0 var(--electric);
+	transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+#slider img:hover {
+	transform: translate(-4px, -4px);
+	box-shadow: 18px 18px 0 var(--accent);
+}
+
+@media (max-width: 768px) {
+	#slider {
+		width: calc(100% - 2rem);
+		margin-top: 6.5rem;
+		margin-bottom: 2rem;
+	}
+
+	#slider img {
+		height: clamp(220px, 68vw, 420px);
+	}
+}
+
+
+#galerijacontainer{
+	margin-top: 7rem;
+}
+
+#onamacontainer{
+	margin-top: 7rem;
+	
+}
+
+
+#kartice{
+	margin-top: 7rem;
+}
+
+/* #kartice>.row row-cols-1 row-cols-md-4 g-4>.col>.card>.card-body>.btn btn-outline-secondary btn-sm{
+	display: inline-flex;
+} */
+
+/* #listcenovnik{
+	margin-top: 7rem;
+} */
+
+/* #listcenovnik>.list-group>.list-group-item-action:hover{
+	color: #313437;
+} */
+
+.list-group-item-action:active{
+	color: #d9534f;
+}
+
+#listcenovnik{
+	width: 50%;
+	margin-left: 5rem;
+}
+
+
+/* .levastrana{
+	width: 50%;
+	display: grid;
+}
+
+.desnastrana{
+	width: 50%;
+	display: grid;
+} */
+
+#kontaktcontainer{
+	margin-top: 7rem;
+}
+
+.containerIzlaznastrana{
+	margin-top: 7rem;
+}
+
+#cenovnikcontainer{
+	margin-top: 7rem;
+}
+
+
+
+
+footer{
+	padding: 2.5rem 1rem;
+	background-color: var(--ink);
+	color: var(--paper);
+	border-top: 6px solid var(--accent);
+	margin-top: auto;
+}
+footer a{
+	color: #d8cfc5;
+	transition: color 0.2s ease;
+	padding: 0.2rem;
+	font-family: "Trebuchet MS", sans-serif;
+	font-size: 0.75rem;
+	letter-spacing: 0.08rem;
+	text-transform: uppercase;
+}
+footer a:hover{
+	color: #ffffff;
+	text-decoration: none;
+}
+footer p{
+	margin-bottom: 0;
+	font-family: "Trebuchet MS", sans-serif;
+	font-size: 0.72rem;
+	letter-spacing: 0.06rem;
+	text-transform: uppercase;
+} 
+
+
+
+#faq{
+	margin-top: 7rem;
+}
+
+/* .container{
+	margin-top: 7rem;
+} */
+
+.containerkristaloterapija{
+	padding: 2rem;
+	margin-top: 7rem;
+	text-align: justify;
+}
+
+/* #kristaloterapijatekst{
+	text-align: justify;
+}
+ */
+
+
+.display-4{
+	margin-left: 3rem;
+}
+
+
+#onamalink{
+	color: black;
+}
+
+#telLink{
+	color: black;
+}
+
+#containerznacenja{
+	margin-top: 7rem;
+}
+/* #znacenjakristala{
+	margin-top: 7rem;
+} */
+
+/* #znacenja{
+	margin-left: 3rem;
+} */
+
+/* #znacenja1{
+	margin-left: 3rem;
+} */
+
+#nazad{
+	color: #313437;
+}
+
+#nazad::after{
+	color: black;
+}
+
+#nazad:hover{
+	color: darkslateblue;
+}
+
+#mapacontainer{
+	margin-top: 7rem;
+}
+
+#mapalista>ul>li>a:hover{
+	color: #a248e8;
+}
+
+#mapalista>ul>li>a{
+	color: black;
+}
+
+#mapalista>ul>ul>li>a:hover{
+	color: #a248e8;
+}
+	
+#mapalista>ul>ul>li>a{
+	color: black;
+}
+
+#mapalista>ul>li{
+	list-style-type: square;
+}
+	
+#mapalista>ul>ul>li{
+	list-style-type: square;
+}
+
+
+
+/* #mapacontainer>.display-4>.row>#mapalista>ul>li>a:hover{
+	color: #bd4fd9;
+} */
